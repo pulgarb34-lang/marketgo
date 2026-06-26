@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mensajes — MarketGo</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .msg-layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 1.5rem;
+      min-height: 60vh;
+    }
+    @media (max-width: 720px) {
+      .msg-layout { grid-template-columns: 1fr; }
+    }
+    .msg-contactos {
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .msg-contacto {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 0.9rem 1rem;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      cursor: pointer;
+      color: inherit;
+      font: inherit;
+    }
+    .msg-contacto:hover { background: rgba(255,255,255,0.04); }
+    .msg-contacto.is-active { background: rgba(255,255,255,0.08); }
+    .msg-contacto__nombre { font-weight: 600; display: block; }
+    .msg-contacto__preview {
+      display: block;
+      font-size: 0.85em;
+      opacity: 0.65;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .msg-chat {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .msg-chat__header {
+      padding: 0.9rem 1rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-weight: 600;
+    }
+    .msg-chat__cuerpo {
+      flex: 1;
+      padding: 1rem;
+      overflow-y: auto;
+      max-height: 50vh;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .msg-bubble {
+      max-width: 75%;
+      padding: 0.6rem 0.9rem;
+      border-radius: 14px;
+      line-height: 1.4;
+      font-size: 0.95em;
+    }
+    .msg-bubble--mio {
+      align-self: flex-end;
+      background: var(--accent-gold-bright, #d8a93a);
+      color: #1a1305;
+    }
+    .msg-bubble--otro {
+      align-self: flex-start;
+      background: rgba(255,255,255,0.08);
+    }
+    .msg-bubble__hora {
+      display: block;
+      font-size: 0.75em;
+      opacity: 0.6;
+      margin-top: 2px;
+    }
+    .msg-chat__form {
+      display: flex;
+      gap: 0.5rem;
+      padding: 0.8rem 1rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .msg-chat__form input {
+      flex: 1;
+    }
+    .msg-vacio {
+      padding: 2rem 1rem;
+      text-align: center;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="navbar-root" class="navbar"></header>
+
+  <main class="container" style="padding-top: var(--sp-5, 2rem); padding-bottom: var(--sp-5, 2rem);">
+    <h1 class="font-display" style="margin-bottom: 1rem;">Mensajes</h1>
+    <div id="contenido-mensajes">
+      <!-- Se renderiza dinámicamente -->
+    </div>
+  </main>
+
+  <footer id="footer-root" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/auth.js"></script>
+  <script type="module" src="js/mensajes.js"></script>
+</body>
+</html>

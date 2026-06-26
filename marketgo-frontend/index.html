@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketGo — Compra y vende con confianza</title>
+  <meta name="description" content="MarketGo: marketplace para comprar y vender productos nuevos y usados entre personas en Chile.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header id="navbar-root" class="navbar"></header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow hero__eyebrow">N.º 1 en compra y venta entre personas</div>
+      <h1 class="hero__title font-display">Compra y vende con <em>confianza</em></h1>
+      <p class="hero__subtitle">Miles de productos verificados, publicados por personas reales cerca de ti.</p>
+      <form class="hero__search" id="form-busqueda-hero" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3" stroke-linecap="round"/></svg>
+        <input type="search" id="input-busqueda-hero" placeholder="Busca: bicicleta, notebook, sillón..." aria-label="Buscar productos">
+      </form>
+    </section>
+
+    <div class="container">
+      <ul class="chip-row" id="chip-row" aria-label="Categorías"></ul>
+    </div>
+
+    <section class="section--tight container" id="seccion-destacados">
+      <div class="section-header">
+        <h2 class="section-header__title font-display">Destacados</h2>
+      </div>
+      <div class="product-grid" id="grid-destacados"></div>
+    </section>
+
+    <section class="section container">
+      <div class="toolbar">
+        <h2 class="section-header__title font-display">Todos los productos</h2>
+        <select class="select" id="select-orden" style="max-width: 220px;" aria-label="Ordenar productos">
+          <option value="recientes">Más recientes</option>
+          <option value="precio-asc">Menor precio</option>
+          <option value="precio-desc">Mayor precio</option>
+          <option value="rating">Mejor calificados</option>
+        </select>
+      </div>
+      <div class="product-grid" id="grid-productos"></div>
+      <div style="text-align:center; margin-top: var(--sp-6);">
+        <button class="btn btn--outline" id="btn-cargar-mas" hidden>Cargar más productos</button>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer-root" class="footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/auth.js"></script>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión — MarketGo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="auth-layout">
+    <aside class="auth-panel">
+      <span class="sello auth-panel__sello"><span>MarketGo<br>Original</span></span>
+      <h1 class="auth-panel__title font-display">Tu próxima <em>buena compra</em> empieza aquí</h1>
+      <p class="auth-panel__text">Une fuerzas con miles de personas que ya compran y venden de forma segura en MarketGo.</p>
+    </aside>
+
+    <div class="auth-form-wrap">
+      <div class="auth-form">
+        <div class="auth-form__logo">Market<span>Go</span></div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab is-active" id="tab-login" role="tab" aria-selected="true">Iniciar sesión</button>
+          <button class="tab" id="tab-registro" role="tab" aria-selected="false">Crear cuenta</button>
+        </div>
+
+        <div class="auth-demo-hint">Cuenta de prueba: demo@marketgo.cl / demo1234</div>
+
+        <form class="auth-panel-form is-active" id="form-login" novalidate>
+          <div class="field" id="campo-login-email">
+            <label class="field__label" for="login-email">Correo electrónico</label>
+            <input class="input" type="email" id="login-email" placeholder="tu@correo.com" required>
+            <span class="field__error">Ingresa un correo válido.</span>
+          </div>
+          <div class="field" id="campo-login-password">
+            <label class="field__label" for="login-password">Contraseña</label>
+            <input class="input" type="password" id="login-password" placeholder="••••••••" required>
+            <span class="field__error">Ingresa tu contraseña.</span>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Ingresar</button>
+          <p class="auth-form__foot">¿Aún no tienes cuenta? <a href="#" id="link-ir-registro">Crear una</a></p>
+        </form>
+
+        <form class="auth-panel-form" id="form-registro" novalidate>
+          <div class="field" id="campo-registro-nombre">
+            <label class="field__label" for="registro-nombre">Nombre completo</label>
+            <input class="input" type="text" id="registro-nombre" placeholder="Tu nombre" required>
+            <span class="field__error">Ingresa tu nombre.</span>
+          </div>
+          <div class="field" id="campo-registro-email">
+            <label class="field__label" for="registro-email">Correo electrónico</label>
+            <input class="input" type="email" id="registro-email" placeholder="tu@correo.com" required>
+            <span class="field__error">Ingresa un correo válido.</span>
+          </div>
+          <div class="field" id="campo-registro-telefono">
+            <label class="field__label" for="registro-telefono">Teléfono</label>
+            <input class="input" type="tel" id="registro-telefono" placeholder="9 1234 5678">
+            <span class="field__error">Ingresa un teléfono válido.</span>
+          </div>
+          <div class="field" id="campo-registro-password">
+            <label class="field__label" for="registro-password">Contraseña</label>
+            <input class="input" type="password" id="registro-password" placeholder="Mínimo 6 caracteres" required>
+            <span class="field__error">La contraseña debe tener al menos 6 caracteres.</span>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Crear cuenta</button>
+          <p class="auth-form__foot">¿Ya tienes cuenta? <a href="#" id="link-ir-login">Inicia sesión</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/components.js"></script>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>
